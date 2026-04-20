@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Siddhant Gautam | Data Science & AI/ML Enthusiast</title>
+    <!-- Fonts: Poppins & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Icons: Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Canvas for Space Theme -->
+    <canvas id="starfield"></canvas>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot" data-cursor></div>
+    <div class="cursor-outline" data-cursor></div>
+
+    <!-- Page Loader -->
+    <div class="loader-wrapper">
+        <div class="loader"></div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">SG.</a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="menu-btn" aria-label="Menu">
+                    <i class="ph ph-list"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu">
+        <ul class="mobile-nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </div>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero section">
+        <div class="hero-wrapper">
+            <div class="hero-image reveal">
+                <div class="image-wrapper">
+                    <img src="math_blackhole.png" alt="Mathematical Black Hole">
+                </div>
+            </div>
+            <div class="hero-content reveal">
+                <p class="hero-greeting">Hi, I am</p>
+                <h1 class="hero-name">Siddhant Gautam</h1>
+                <h2 class="hero-tagline">Data Science & AI/ML Enthusiast</h2>
+                <p class="hero-desc">Building intelligent, clean and efficient digital solutions.</p>
+                <div class="hero-cta">
+                    <a href="#projects" class="btn btn-primary">View Work</a>
+                    <a href="#contact" class="btn btn-outline">Contact</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+        <div class="container">
+            <h2 class="section-title reveal">About Me</h2>
+            <div class="about-content reveal">
+                <div class="about-text">
+                    <p>I am a Data Science and AI/ML enthusiast with a strong passion for building intelligent and efficient digital solutions.</p>
+                    <p>I enjoy working with Python and modern technologies to solve real-world problems and continuously improve my technical and analytical skills.</p>
+                    <p>Based in Gurugram, India, I am constantly exploring new ways to harness data and artificial intelligence to drive innovation.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills section">
+        <div class="container">
+            <h2 class="section-title reveal">Skills & Expertise</h2>
+            
+            <div class="skills-wrapper">
+                <div class="skills-category reveal">
+                    <h3 class="category-title"><i class="ph ph-terminal-window"></i> Technical Skills</h3>
+                    <div class="skills-grid">
+                        <div class="skill-card">
+                            <i class="ph ph-file-py skill-icon"></i>
+                            <h4>Python</h4>
+                        </div>
+                        <div class="skill-card">
+                            <i class="ph ph-code skill-icon"></i>
+                            <h4>C Programming</h4>
+                        </div>
+                        <div class="skill-card">
+                            <i class="ph ph-browser skill-icon"></i>
+                            <h4>HTML/CSS</h4>
+                        </div>
+                        <div class="skill-card">
+                            <i class="ph ph-file-js skill-icon"></i>
+                            <h4>JavaScript</h4>
+                        </div>
+                        <div class="skill-card">
+                            <i class="ph ph-brain skill-icon"></i>
+                            <h4>Machine Learning <span class="badge">Basics</span></h4>
+                        </div>
+                        <div class="skill-card">
+                            <i class="ph ph-chart-bar skill-icon"></i>
+                            <h4>Data Analysis</h4>
+                        </div>
+                        <div class="skill-card">
+                            <i class="ph ph-lightbulb skill-icon"></i>
+                            <h4>Problem Solving</h4>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skills-category reveal">
+                    <h3 class="category-title"><i class="ph ph-wrench"></i> Tools</h3>
+                    <div class="skills-grid">
+                        <div class="skill-card">
+                            <i class="ph ph-code-block skill-icon"></i>
+                            <h4>VS Code</h4>
+                        </div>
+                        <div class="skill-card">
+                            <i class="ph ph-git-merge skill-icon"></i>
+                            <h4>Git & GitHub</h4>
+                        </div>
+                        <div class="skill-card">
+                            <i class="ph ph-compass-tool skill-icon"></i>
+                            <h4>AutoCAD</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects section">
+        <div class="container">
+            <h2 class="section-title reveal">My Projects</h2>
+            <p class="section-subtitle reveal">Dynamically fetched from my GitHub Profile</p>
+            
+            <div class="loader-github" id="github-loader">
+                <div class="loader"></div>
+            </div>
+
+            <div id="github-repos" class="projects-grid">
+                <!-- Project cards will be injected here via JS -->
+            </div>
+
+            <div class="projects-cta reveal">
+                <a href="https://github.com/Sidhant-Gautam-25" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                    <i class="ph ph-github-logo"></i> View All Projects
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+        <div class="container">
+            <h2 class="section-title reveal">Get In Touch</h2>
+            <div class="contact-content reveal">
+                <div class="contact-info">
+                    <h3>Let's build something together!</h3>
+                    <p>I'm always open to discussing data science projects, AI/ML ideas, or new opportunities.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="ph ph-envelope-simple"></i>
+                            <a href="mailto:sidhantgautam00@gmail.com">sidhantgautam00@gmail.com</a>
+                        </div>
+                        <div class="contact-item">
+                            <i class="ph ph-map-pin"></i>
+                            <span>Gurugram, India</span>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://github.com/Sidhant-Gautam-25" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                            <i class="ph ph-github-logo"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/sidhant-gautam-77823536a/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                            <i class="ph ph-linkedin-logo"></i>
+                        </a>
+                    </div>
+                </div>
+                <form class="contact-form" id="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" placeholder="Email Address" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2026 Siddhant Gautam. All rights reserved.</p>
+                <div class="footer-socials">
+                    <a href="https://github.com/Sidhant-Gautam-25" target="_blank" rel="noopener noreferrer"><i class="ph ph-github-logo"></i></a>
+                    <a href="https://www.linkedin.com/in/sidhant-gautam-77823536a/" target="_blank" rel="noopener noreferrer"><i class="ph ph-linkedin-logo"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JS -->
+    <script src="script.js"></script>
+</body>
+</html>
